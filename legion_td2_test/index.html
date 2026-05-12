@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тест по игре Legion TD2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="screen-start" class="screen">
+  <h1>Тест по игре Legion TD2</h1>
+  <button id="btn-start">Начать тест</button>
+</div>
+
+<div id="screen-test" class="screen hidden">
+  <h2>Основной Боец: <span id="fighter-name"></span></h2>
+  <div id="fighter-card" class="character-card">
+    <img id="fighter-img" src="" alt="фото бойца" width="150">
+    <div class="character-stats">
+      <div class="stat-line">
+        <img class="stat-icon" id="fighter-attack-icon" src="" alt="атака">
+        <span id="fighter-attack-text"></span>
+      </div>
+      <div class="stat-line">
+        <img class="stat-icon" id="fighter-armor-icon" src="" alt="броня">
+        <span id="fighter-armor-text"></span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Волна: <span id="wave-name"></span></h2>
+  <div id="wave-card" class="character-card">
+    <img id="wave-img" src="" alt="фото волны" width="150">
+    <div class="character-stats">
+      <div class="stat-line">
+        <img class="stat-icon" id="wave-attack-icon" src="" alt="атака">
+        <span id="wave-attack-text"></span>
+      </div>
+      <div class="stat-line">
+        <img class="stat-icon" id="wave-armor-icon" src="" alt="броня">
+        <span id="wave-armor-text"></span>
+      </div>
+    </div>
+  </div>
+
+  <div id="questions-container"></div>
+  <div id="feedback"></div>
+
+  <button id="btn-confirm">Подтвердить</button>
+  <button id="btn-continue" class="hidden">Продолжить тест</button>
+  <button id="btn-stop">Остановить тест</button>
+  <div id="score-current">Правильно: 0 / 0</div>
+</div>
+
+<div id="screen-report" class="screen hidden">
+  <h2 id="report-title"></h2>
+  <p id="report-total"></p>
+  <p id="report-correct"></p>
+  <button id="btn-restart">Пройти заново</button>
+</div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
